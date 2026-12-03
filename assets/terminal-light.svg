@@ -67,7 +67,7 @@
   <text x="465" y="274" fill="#1F2328" font-size="14.5" font-weight="700">3</text>
   <line x1="574" y1="244" x2="574" y2="276" stroke="#E5E9F0" stroke-width="1" />
   <text x="590" y="252" fill="#8C959F" font-size="9.5" letter-spacing="0.6">REPOS</text>
-  <text x="590" y="274" fill="#1F2328" font-size="14.5" font-weight="700">6</text>
+  <text x="590" y="274" fill="#1F2328" font-size="14.5" font-weight="700">7</text>
   <line x1="699" y1="244" x2="699" y2="276" stroke="#E5E9F0" stroke-width="1" />
   <text x="715" y="252" fill="#8C959F" font-size="9.5" letter-spacing="0.6">TENURE</text>
   <text x="715" y="274" fill="#1F2328" font-size="14.5" font-weight="700">4.3 yrs</text>
@@ -85,18 +85,18 @@
   <text x="59" y="411.5" fill="#8C959F" font-size="10.5">TypeScript</text>
   <text x="274" y="411.5" text-anchor="end" fill="#8C959F" font-size="10.5">⑂ 0</text>
   <rect x="300" y="338" width="256" height="84" rx="7" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1" />
-  <text x="314" y="360" fill="#0969DA" font-size="12" font-weight="600">skills-voice-agent</text>
+  <text x="314" y="360" fill="#0969DA" font-size="12" font-weight="600">OpenSpace</text>
   <text x="542" y="360" text-anchor="end" fill="#57606A" font-size="11">★ 0</text>
-  <text x="314" y="379" fill="#57606A" font-size="10.5">Framework-Free Voice-Ready</text>
-  <text x="314" y="394" fill="#57606A" font-size="10.5">Personal Assistant with…</text>
+  <text x="314" y="379" fill="#57606A" font-size="10.5">参考 QSpace Pro 设计的原生开源</text>
+  <text x="314" y="394" fill="#57606A" font-size="10.5">macOS 多窗格文件管理器（Swift 6…</text>
   <circle cx="318" cy="408" r="3.5" fill="#0969DA" />
-  <text x="327" y="411.5" fill="#8C959F" font-size="10.5">Python</text>
+  <text x="327" y="411.5" fill="#8C959F" font-size="10.5">Swift</text>
   <text x="542" y="411.5" text-anchor="end" fill="#8C959F" font-size="10.5">⑂ 0</text>
   <rect x="568" y="338" width="256" height="84" rx="7" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1" />
-  <text x="582" y="360" fill="#0969DA" font-size="12" font-weight="600">agent-arena-eval</text>
+  <text x="582" y="360" fill="#0969DA" font-size="12" font-weight="600">skills-voice-agent</text>
   <text x="810" y="360" text-anchor="end" fill="#57606A" font-size="11">★ 0</text>
-  <text x="582" y="379" fill="#57606A" font-size="10.5">LLM Agent Red-Team Security</text>
-  <text x="582" y="394" fill="#57606A" font-size="10.5">Scanner (Prompt Injection…</text>
+  <text x="582" y="379" fill="#57606A" font-size="10.5">Framework-Free Voice-Ready</text>
+  <text x="582" y="394" fill="#57606A" font-size="10.5">Personal Assistant with…</text>
   <circle cx="586" cy="408" r="3.5" fill="#0969DA" />
   <text x="595" y="411.5" fill="#8C959F" font-size="10.5">Python</text>
   <text x="810" y="411.5" text-anchor="end" fill="#8C959F" font-size="10.5">⑂ 0</text>
@@ -104,7 +104,7 @@
 
   <!-- Section 3: Contribution matrix -->
   <text x="32" y="458" font-size="12"><tspan fill="#0969DA" font-weight="600">❯ </tspan><tspan fill="#1F2328" font-weight="600">git</tspan><tspan fill="#8C959F"> log --graph --since="1 year"</tspan></text>
-  <text x="698" y="458" text-anchor="end" fill="#57606A" font-size="10.5">73 contributions in the last year</text>
+  <text x="698" y="458" text-anchor="end" fill="#57606A" font-size="10.5">74 contributions in the last year</text>
   <text x="734" y="458" text-anchor="end" fill="#8C959F" font-size="9.5">Less</text>
   <rect x="740" y="450" width="8" height="8" rx="2" fill="#EBEDF0" />
   <rect x="751" y="450" width="8" height="8" rx="2" fill="#CBE4FF" />
@@ -480,7 +480,7 @@
   <rect x="812" y="487" width="11" height="11" rx="2.5" fill="#0969DA" />
   <rect x="812" y="502" width="11" height="11" rx="2.5" fill="#0969DA" />
   <rect x="812" y="517" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="812" y="532" width="11" height="11" rx="2.5" fill="#EBEDF0" />
+  <rect x="812" y="532" width="11" height="11" rx="2.5" fill="#CBE4FF" />
   <rect x="812" y="547" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="812" y="562" width="11" height="11" rx="2.5" fill="#EBEDF0" />
 
