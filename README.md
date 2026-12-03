@@ -10,6 +10,8 @@
       &nbsp;·&nbsp;
       <a href="https://royhang.github.io/PaperBridge/">Live Demo</a>
       &nbsp;·&nbsp;
+      <a href="https://github.com/royhang/OpenSpace"><strong>OpenSpace</strong></a>
+      &nbsp;·&nbsp;
       <a href="https://github.com/royhang/codeops-agent"><strong>codeops-agent</strong></a>
       &nbsp;·&nbsp;
       <a href="https://github.com/royhang?tab=repositories">All Repositories</a>
