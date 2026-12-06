@@ -23,7 +23,7 @@
   <circle cx="38" cy="19" r="5" fill="#D0D7DE" />
   <circle cx="54" cy="19" r="5" fill="#D0D7DE" />
   <text x="428" y="23" text-anchor="middle" fill="#57606A" font-size="11.5" font-weight="500">royhang@github — zsh — 108×34</text>
-  <text x="824" y="23" text-anchor="end" fill="#8C959F" font-size="10.5">UTF-8 · SYNCED 2026-12-05</text>
+  <text x="824" y="23" text-anchor="end" fill="#8C959F" font-size="10.5">UTF-8 · SYNCED 2026-12-06</text>
 
   <!-- Section 1: Neofetch hero -->
   <text x="32" y="64" font-size="12"><tspan fill="#0969DA" font-weight="600">❯ </tspan><tspan fill="#1F2328" font-weight="600">neofetch</tspan><tspan fill="#8C959F"> --profile</tspan></text>
@@ -423,15 +423,15 @@
   <rect x="692" y="472" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="692" y="487" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="692" y="502" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="692" y="517" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="692" y="532" width="11" height="11" rx="2.5" fill="#EBEDF0" />
+  <rect x="692" y="517" width="11" height="11" rx="2.5" fill="#CBE4FF" />
+  <rect x="692" y="532" width="11" height="11" rx="2.5" fill="#80BEFF" />
   <rect x="692" y="547" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="692" y="562" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="707" y="472" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="707" y="487" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="707" y="502" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="707" y="517" width="11" height="11" rx="2.5" fill="#CBE4FF" />
-  <rect x="707" y="532" width="11" height="11" rx="2.5" fill="#80BEFF" />
+  <rect x="707" y="517" width="11" height="11" rx="2.5" fill="#EBEDF0" />
+  <rect x="707" y="532" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="707" y="547" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="707" y="562" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="722" y="472" width="11" height="11" rx="2.5" fill="#EBEDF0" />
@@ -465,23 +465,23 @@
   <rect x="782" y="472" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="782" y="487" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="782" y="502" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="782" y="517" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="782" y="532" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="782" y="547" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="782" y="562" width="11" height="11" rx="2.5" fill="#EBEDF0" />
+  <rect x="782" y="517" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="782" y="532" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="782" y="547" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="782" y="562" width="11" height="11" rx="2.5" fill="#0969DA" />
   <rect x="797" y="472" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="797" y="487" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="797" y="502" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="797" y="517" width="11" height="11" rx="2.5" fill="#0969DA" />
-  <rect x="797" y="532" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="797" y="487" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="797" y="502" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="797" y="517" width="11" height="11" rx="2.5" fill="#EBEDF0" />
+  <rect x="797" y="532" width="11" height="11" rx="2.5" fill="#CBE4FF" />
   <rect x="797" y="547" width="11" height="11" rx="2.5" fill="#0969DA" />
-  <rect x="797" y="562" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="797" y="562" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="812" y="472" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="812" y="487" width="11" height="11" rx="2.5" fill="#0969DA" />
-  <rect x="812" y="502" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="812" y="487" width="11" height="11" rx="2.5" fill="#EBEDF0" />
+  <rect x="812" y="502" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="812" y="517" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="812" y="532" width="11" height="11" rx="2.5" fill="#CBE4FF" />
-  <rect x="812" y="547" width="11" height="11" rx="2.5" fill="#0969DA" />
+  <rect x="812" y="532" width="11" height="11" rx="2.5" fill="#EBEDF0" />
+  <rect x="812" y="547" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="812" y="562" width="11" height="11" rx="2.5" fill="#EBEDF0" />
 
   <!-- Bottom status bar -->
