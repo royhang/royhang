@@ -23,7 +23,7 @@
   <circle cx="38" cy="19" r="5" fill="#D0D7DE" />
   <circle cx="54" cy="19" r="5" fill="#D0D7DE" />
   <text x="428" y="23" text-anchor="middle" fill="#57606A" font-size="11.5" font-weight="500">royhang@github — zsh — 108×34</text>
-  <text x="824" y="23" text-anchor="end" fill="#8C959F" font-size="10.5">UTF-8 · SYNCED 2026-12-08</text>
+  <text x="824" y="23" text-anchor="end" fill="#8C959F" font-size="10.5">UTF-8 · SYNCED 2026-12-09</text>
 
   <!-- Section 1: Neofetch hero -->
   <text x="32" y="64" font-size="12"><tspan fill="#0969DA" font-weight="600">❯ </tspan><tspan fill="#1F2328" font-weight="600">neofetch</tspan><tspan fill="#8C959F"> --profile</tspan></text>
@@ -61,7 +61,7 @@
   <text x="414" y="213.0" fill="#1F2328" font-size="11.5">royhang.github.io/PaperBridge</text>
   <rect x="324" y="234" width="500" height="52" rx="7" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1" />
   <text x="340" y="252" fill="#8C959F" font-size="9.5" letter-spacing="0.6">COMMITS (1Y)</text>
-  <text x="340" y="274" fill="#1F2328" font-size="14.5" font-weight="700">70</text>
+  <text x="340" y="274" fill="#1F2328" font-size="14.5" font-weight="700">72</text>
   <line x1="449" y1="244" x2="449" y2="276" stroke="#E5E9F0" stroke-width="1" />
   <text x="465" y="252" fill="#8C959F" font-size="9.5" letter-spacing="0.6">STARS</text>
   <text x="465" y="274" fill="#1F2328" font-size="14.5" font-weight="700">4</text>
@@ -104,7 +104,7 @@
 
   <!-- Section 3: Contribution matrix -->
   <text x="32" y="458" font-size="12"><tspan fill="#0969DA" font-weight="600">❯ </tspan><tspan fill="#1F2328" font-weight="600">git</tspan><tspan fill="#8C959F"> log --graph --since="1 year"</tspan></text>
-  <text x="698" y="458" text-anchor="end" fill="#57606A" font-size="10.5">79 contributions in the last year</text>
+  <text x="698" y="458" text-anchor="end" fill="#57606A" font-size="10.5">82 contributions in the last year</text>
   <text x="734" y="458" text-anchor="end" fill="#8C959F" font-size="9.5">Less</text>
   <rect x="740" y="450" width="8" height="8" rx="2" fill="#EBEDF0" />
   <rect x="751" y="450" width="8" height="8" rx="2" fill="#CBE4FF" />
@@ -478,8 +478,8 @@
   <rect x="797" y="562" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="812" y="472" width="11" height="11" rx="2.5" fill="#CBE4FF" />
   <rect x="812" y="487" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="812" y="502" width="11" height="11" rx="2.5" fill="#EBEDF0" />
-  <rect x="812" y="517" width="11" height="11" rx="2.5" fill="#EBEDF0" />
+  <rect x="812" y="502" width="11" height="11" rx="2.5" fill="#CBE4FF" />
+  <rect x="812" y="517" width="11" height="11" rx="2.5" fill="#80BEFF" />
   <rect x="812" y="532" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="812" y="547" width="11" height="11" rx="2.5" fill="#EBEDF0" />
   <rect x="812" y="562" width="11" height="11" rx="2.5" fill="#EBEDF0" />
